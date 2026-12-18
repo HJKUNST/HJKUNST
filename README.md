@@ -15,6 +15,7 @@ Portfolio and case studies: **[lkkunst1.xyz](https://lkkunst1.xyz)**
 
 ### Code you can read here
 
+- [goods-shop](https://github.com/HJKUNST/goods-shop): the preorder shop behind the GMW merch collection. It matches bank deposit texts to open orders and keeps an order page buyers can return to after paying. Next.js, Supabase, Cloudflare Workers.
 - [crypto-signal-menubar](https://github.com/HJKUNST/crypto-signal-menubar): a macOS menu bar app that shows top token prices and the Korean premium on USDT and USDC. Swift, AppKit.
 - [desweet](https://github.com/HJKUNST/desweet): an iOS app that logs a sugar craving and starts a ten-minute timer in two taps. SwiftUI, SwiftData.
 - [byos](https://github.com/HJKUNST/byos): a macOS tool for offline public offices that turns a settlement PDF into an Excel sheet after one generation step. Swift.
