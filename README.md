@@ -16,6 +16,8 @@ Portfolio and case studies: **[lkkunst1.xyz](https://lkkunst1.xyz)**
 ### Code you can read here
 
 - [crypto-signal-menubar](https://github.com/HJKUNST/crypto-signal-menubar): a macOS menu bar app that shows top token prices and the Korean premium on USDT and USDC. Swift, AppKit.
+- [desweet](https://github.com/HJKUNST/desweet): an iOS app that logs a sugar craving and starts a ten-minute timer in two taps. SwiftUI, SwiftData.
+- [byos](https://github.com/HJKUNST/byos): a macOS tool for offline public offices that turns a settlement PDF into an Excel sheet after one generation step. Swift.
 - [doughcon-level-collector](https://github.com/HJKUNST/doughcon-level-collector): collects the unofficial Pentagon Pizza Index every 30 minutes into a time series for comparison with US markets. Cloudflare Workers, TypeScript, Python.
 - [pay-gak](https://github.com/HJKUNST/pay-gak): an ideathon demo of early settlement for merchants paid in a won stablecoin. TypeScript.
 - [claude-typo-redirector](https://github.com/HJKUNST/claude-typo-redirector): a Zsh helper that catches misspellings of the `claude` command. Shell.
