@@ -1,27 +1,29 @@
-## Hi I'm Laura
-<p>
-Hi there! 👋 <br/><br/>
-I am a UI/UX and Product Designer with a passion for solving design challenges through data-driven solutions that deliver visually impactful results. I excel in communicating visual elements, bridging the gap between man-to-man interactions and man-to-computer interfaces, ensuring seamless user experiences.
-<br/><br/>
-Additionally, I have a growing focus on frontend development, specializing in component-driven development, design tokens, and design systems, aiming to bring consistency and scalability to digital products.
-</p>
-<br>
+## Heejoo Kim (Laura)
 
-### 🐈‍⬛ Tools 🐈‍⬛
-<p align="left">
-<img src="https://cdn4.iconfinder.com/data/icons/logos-and-brands/512/23_Photoshop_Adobe_logo_logos-512.png" alt="Ps" width="30" height="30"/>
-<img src="https://cdn4.iconfinder.com/data/icons/logos-and-brands/512/11_Illustrator_Adobe_Ai_logo_logos-1024.png" alt="Ai" width="30" height="30"/>
-<img src="https://cdn4.iconfinder.com/data/icons/logos-and-brands/512/4_Indesign_Adobe_logo_logos-512.png" alt="Id" width="30" height="30"/>
-<img src="https://cdn4.iconfinder.com/data/icons/logos-and-brands/512/8_Premier_Pro_Adobe_logo_logos-1024.png" alt="Id" width="30" height="30"/>
-<img src="https://cdn4.iconfinder.com/data/icons/logos-and-brands/512/16_Aftereffects_After_Effects_Adobe_logo_logos-128.png" alt="Id" width="30" height="30"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="figma" width="30" height="30"/>
-<img src="https://cdn2.iconfinder.com/data/icons/metro-uinvert-dock/256/Blender.png" alt="blender" width="30" height="30"/>
-<img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/zeplin-icon.png" alt="zeplin" width="30" height="30"/>
-<img src="https://cdn1.iconfinder.com/data/icons/logotypes/32/badge-html-5-512.png" alt="html5" width="30" height="30"/>
-<img src="https://cdn1.iconfinder.com/data/icons/logotypes/32/badge-css-3-512.png" alt="css3" width="30" height="30"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="javascript" width="30" height="30"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="react" width="30" height="30"/>
-<img src="https://user-images.githubusercontent.com/18430599/38112659-491f9112-3368-11e8-8b65-1725f19a61fa.png" alt="storybook" width="30" height="30" />
-</p>
-<br/>
+I design financial and trading interfaces, then build them. My work runs from swap and trading flows to a native price-checking tool, a preorder shop with bank-transfer matching, and a research archive.
 
+Portfolio and case studies: **[lkkunst1.xyz](https://lkkunst1.xyz)**
+
+### Selected work
+
+| Project | My part | Built with |
+|---|---|---|
+| [Eisen Finance trading experience](https://lkkunst1.xyz/works/eisen) | Product design and front-end: swap and trading flows, the design system, the landing page | Figma, Next.js, GSAP, GA4 |
+| [Korea–Germany Journalism Partnership archive](https://lkkunst1.xyz/works/kor-deu) ([live](https://koreagermanypartnership.org)) | Design, development, project management | Astro |
+| [GMW merch and online shop](https://lkkunst1.xyz/works/goods-shop) | Collection design, full-stack shop, pricing, operations | Next.js, Supabase, Cloudflare Workers, Resend |
+| [HODL Bot, Telegram trading bot UX](https://lkkunst1.xyz/works/hodl-bot) | Conversation design and pitch deck; third place at the Hyperliquid Hackathon | Figma |
+
+### Code you can read here
+
+- [crypto-signal-menubar](https://github.com/HJKUNST/crypto-signal-menubar): a macOS menu bar app that shows top token prices and the Korean premium on USDT and USDC. Swift, AppKit.
+- [doughcon-level-collector](https://github.com/HJKUNST/doughcon-level-collector): collects the unofficial Pentagon Pizza Index every 30 minutes into a time series for comparison with US markets. Cloudflare Workers, TypeScript, Python.
+- [pay-gak](https://github.com/HJKUNST/pay-gak): an ideathon demo of early settlement for merchants paid in a won stablecoin. TypeScript.
+- [claude-typo-redirector](https://github.com/HJKUNST/claude-typo-redirector): a Zsh helper that catches misspellings of the `claude` command. Shell.
+
+### Tools
+
+Figma, TypeScript, React and Next.js, Astro, Swift, GSAP, Supabase, Storybook
+
+### Contact
+
+[Contact via the portfolio](https://lkkunst1.xyz/about) · [LinkedIn](https://www.linkedin.com/in/laura-hj-kim-a761b8223/) · [Blog](https://hjkunst.github.io/)
